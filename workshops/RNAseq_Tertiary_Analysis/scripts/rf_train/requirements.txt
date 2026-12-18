@@ -1,5 +1,5 @@
 boto3==1.35.16
 sagemaker==2.231.0
-mlflow==3.1.4
+mlflow==3.18.0
 sagemaker-mlflow==0.2.0
 protobuf==3.20.1
