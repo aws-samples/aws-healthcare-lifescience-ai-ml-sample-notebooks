@@ -14,5 +14,5 @@ dependencies = [
 dev = [
     "bedrock-agentcore>=0.1.3",
     "bedrock-agentcore-starter-toolkit>=0.1.8",
-    "strands-agents>=1.7.1",
+    "strands-agents>=1.48.0",
 ]
